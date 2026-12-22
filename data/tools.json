@@ -2374,6 +2374,35 @@
       "kind": "tool",
       "reference_urls": [],
       "added": "2026-05-14"
+    },
+    {
+      "id": "webgpu-storm-clouds",
+      "name": "WebGPU storm clouds",
+      "summary": "Read, copy or save the WGSL shaders for a single storm scene. The viewer works offline without WebGPU. The animation uses WebGPU and contains lightning flashes.",
+      "url": "https://anriku-ventures.github.io/webgpu-storm-clouds/clouds.html?shader=storm-cloud",
+      "source_url": "https://github.com/anriku-ventures/webgpu-storm-clouds",
+      "authors": [
+        {
+          "name": "Anriku",
+          "url": "https://anriku.com",
+          "github": "https://github.com/anriku-ventures"
+        }
+      ],
+      "license": "MIT",
+      "tags": [
+        "webgpu",
+        "wgsl",
+        "shaders"
+      ],
+      "categories": [
+        "developer"
+      ],
+      "runtime": {
+        "single_file": true,
+        "offline": "yes",
+        "needs_network": false
+      },
+      "kind": "tool"
     }
   ]
 }
