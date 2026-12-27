@@ -2374,6 +2374,37 @@
       "kind": "tool",
       "reference_urls": [],
       "added": "2026-05-14"
+    },
+    {
+      "id": "prism-localization",
+      "name": "Prism",
+      "summary": "Compare two local JSON translation files for missing keys and placeholders. Adjust text size and button width to see when translated labels clip or wrap.",
+      "url": "https://thamaraiselvans2005.github.io/prism/",
+      "source_url": "https://github.com/ThamaraiselvanS2005/prism",
+      "authors": [
+        {
+          "name": "Prism contributors",
+          "url": "https://github.com/ThamaraiselvanS2005/prism/graphs/contributors"
+        }
+      ],
+      "license": "MIT",
+      "tags": [
+        "localization",
+        "json",
+        "testing"
+      ],
+      "categories": [
+        "developer",
+        "text-data"
+      ],
+      "runtime": {
+        "single_file": false,
+        "offline": "yes",
+        "needs_network": false
+      },
+      "kind": "tool",
+      "reference_urls": [],
+      "added": "2026-12-27"
     }
   ]
 }
